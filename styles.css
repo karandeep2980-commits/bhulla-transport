@@ -154,7 +154,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .hub{fill:var(--red)}
 .hub-ring{fill:none;stroke:var(--red2);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}
 @keyframes ping{from{transform:scale(1);opacity:1}to{transform:scale(3.4);opacity:0}}
-.city{fill:var(--paper)}
+.cities circle{fill:var(--paper)}
+.border{fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.5;stroke-dasharray:2 6}
+.map text.zone{fill:rgba(255,255,255,.28);font:800 22px "Barlow Condensed",sans-serif;letter-spacing:.2em}
+.equip{list-style:none;padding:0;margin:0 0 30px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.equip li{background:#fff;border:1px solid #e3d9d6;border-left:4px solid var(--red);border-radius:8px;padding:12px 14px}
+.equip b{display:block;font:800 22px/1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.equip span{font-size:14px;color:#6b5b58}
+@media(max-width:480px){.equip{grid-template-columns:minmax(0,1fr)}}
 .runner{fill:#fff}
 .map text{fill:#cdbfbc;font:600 13px Barlow,sans-serif;letter-spacing:.12em}
 .map .hub-label{fill:#fff;font-weight:700}
@@ -188,8 +195,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .form .row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 @media(max-width:560px){.form .row{grid-template-columns:minmax(0,1fr)}}
 .form label{display:grid;gap:8px;font-weight:600;font-size:15px}
-.form input,.form textarea{font:16px Barlow,sans-serif;color:#fff;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:13px 14px;min-height:48px;transition:border-color .2s}
-.form input:focus,.form textarea:focus{border-color:var(--red2);outline:none}
+.form input,.form textarea,.form select{font:16px Barlow,sans-serif;color:#fff;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:13px 14px;min-height:48px;transition:border-color .2s}
+.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--red2);outline:none}
 .form input::placeholder,.form textarea::placeholder{color:#7d6e6b}
 .form .btn{justify-self:start}
 .form-msg{color:#ffb3b5;min-height:1.6em}
